@@ -1,3 +1,4 @@
 Content
 ---
-[Test](wiki/zxczxczxc)
+* [Test](wiki/zxczxczxc)
+  * [Test2](wiki/zxczxczxc)
