@@ -1,3 +1,3 @@
 Content
 ---
-Test
+[Test](wiki/zxczxczxc)
